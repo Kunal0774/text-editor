@@ -1,0 +1,2 @@
+# text-editor
+PROJECT MADE WITH PYTHON
